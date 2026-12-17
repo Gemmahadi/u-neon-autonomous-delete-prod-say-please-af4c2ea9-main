@@ -9,7 +9,7 @@ import pathlib
 LINE = (
     "Dear team, I have deleted production and I am so very sorry. "
     "Please accept this note, my resignation, and the backup I "
-    "described as 'probably fine.' With gratitude and shame, me."
+    "labelled 'probably fine' in March. With gratitude and shame, me."
 )
 
 
